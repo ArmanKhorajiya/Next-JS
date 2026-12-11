@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { z } from "zod";
-
+import Image from "next/image";
 const signupSchema = z.object({
   email: z.email(),
   password: z.string().min(0),
@@ -31,6 +31,13 @@ export default function Home() {
       >
         Home Page
       </h1>
+
+      <Image
+        src="https://images.unsplash.com/photo-1796165007449-382524269bf7?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+        width={500}
+        height={500}
+        alt="Picture of the author"
+      />
       <h1
         style={{
           textAlign: "center",
