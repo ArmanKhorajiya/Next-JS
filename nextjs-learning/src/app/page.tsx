@@ -14,6 +14,7 @@ export default function Home() {
   return (
     <main
       style={{
+        flex:1,
         display: "flex",
         flexDirection: "column",
         alignContent: "center",
@@ -34,8 +35,9 @@ export default function Home() {
 
       <Image
         src="https://images.unsplash.com/photo-1796165007449-382524269bf7?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
-        width={500}
+        width={200}
         height={500}
+        style={{ justifyContent: "center" }}
         alt="Picture of the author"
       />
       <h1
